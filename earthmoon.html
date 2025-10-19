@@ -1,0 +1,20 @@
+<html>
+  
+<head>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+  
+</head>  
+  
+<body>
+   <a-scene>
+    <a-sky src = "space.jpg" ></a-sky>
+    <a-sphere position="0 0 0" radius = "3" src = "earth.jpeg" animation = "property:rotation; to: 0 360 0;loop:true;dur:10000">
+    <a-sphere position="-10 0 0" radius = "0.5" src = "Moon_texture.jpg" animation = "property:rotation; to: 50 360 0;loop:true;dur:900000"> </a-sphere>
+    <a-sphere position="50 0 10" radius = "200" src = "sun.jpg"> </a-sphere>
+    </a-sphere>
+
+   </a-scene>
+
+</body>
+  
+</html>
